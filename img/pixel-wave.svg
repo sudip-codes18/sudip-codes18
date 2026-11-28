@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -9 32 49" width="160" height="245" role="img" aria-label="Pixel boy waving hello">
+  <style>
+    .eo { animation: eo 3.4s steps(1,end) infinite; }
+    .ec { opacity: 0; animation: ec 3.4s steps(1,end) infinite; }
+    @keyframes eo { 0% { opacity: 1; } 94% { opacity: 0; } 97% { opacity: 1; } }
+    @keyframes ec { 0% { opacity: 0; } 94% { opacity: 1; } 97% { opacity: 0; } }
+    .bob { animation: bobW .8s steps(1,end) infinite; }
+    .w1 { animation: w1 .8s steps(1,end) infinite; }
+    .w2 { opacity: 0; animation: w2 .8s steps(1,end) infinite; }
+    @keyframes bobW { 0% { transform: translateY(-1px); } 50% { transform: translateY(0); } }
+    @keyframes w1 { 0% { opacity: 1; } 50% { opacity: 0; } }
+    @keyframes w2 { 0% { opacity: 0; } 50% { opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) {
+      .bob, .w1, .w2, .eo, .ec { animation: none; }
+      .w2 { opacity: 0; }
+    }
+  </style>
+  <g shape-rendering="crispEdges">
+    <path fill="#000000" d="M9 39h14v1h-14z"/>
+    <path fill="#000" opacity=".22" d="M9 39h14v1h-14z"/>
+    <g class="bob">
+    <path fill="#f7d6b8" d="M11 35h4v2h-4zM17 35h4v2h-4zM14 22h4v2h-4z"/>
+    <path fill="#22222e" d="M9 37h6v2h-6zM17 37h6v2h-6z"/>
+    <path fill="#2a62b0" d="M10 31h12v3h-12zM10 34h5v1h-5zM17 34h5v1h-5z"/>
+    <path fill="#234f93" d="M10 33h12v1h-12z"/>
+    <path fill="#2e7fd6" d="M10 22h12v9h-12z"/>
+    <path fill="#2568b3" d="M10 30h12v1h-12z"/>
+    <path fill="#f5f8ff" d="M11 22h3v1h-3zM18 22h3v1h-3zM12 23h2v1h-2zM18 23h2v1h-2z"/>
+    <path fill="#cfe3fb" d="M15 24h2v3h-2z"/>
+    <path fill="#2e7fd6" d="M8 23h2v4h-2z"/>
+    <path fill="#f7d6b8" d="M8 27h2v5h-2z"/>
+    <g class="w1"><path fill="#2e7fd6" d="M22 23h2v2h-2zM24 21h2v2h-2z"/>
+    <path fill="#f7d6b8" d="M26 19h2v2h-2zM27 17h2v2h-2zM27 14h3v3h-3z"/></g>
+    <g class="w2"><path fill="#2e7fd6" d="M22 23h2v2h-2zM24 21h2v2h-2z"/>
+    <path fill="#f7d6b8" d="M26 19h2v2h-2zM25 17h2v2h-2zM24 14h3v3h-3z"/></g>
+  <g class="head">
+    <path fill="#cdb28a" d="M11 2h10v1h-10zM9 3h14v1h-14zM8 4h16v1h-16zM7 5h18v2h-18z"/>
+    <path fill="#b8996b" d="M7 7h18v1h-18z"/>
+    <path fill="#2b2b2b" d="M5 8h22v1h-22zM6 9h20v1h-20z"/>
+    <path fill="#3a9d5d" d="M14 4h4v3h-4z"/>
+    <path fill="#ffffff" d="M15 5h2v1h-2zM14 19h4v1h-4z"/>
+    <path fill="#1b1b1b" d="M7 10h18v1h-18zM7 11h4v1h-4zM21 11h4v1h-4zM7 12h2v2h-2zM23 12h2v2h-2z"/>
+    <path fill="#f7d6b8" d="M11 11h10v1h-10zM9 12h14v2h-14zM8 14h16v4h-16zM9 18h14v1h-14zM10 19h12v1h-12zM11 20h10v1h-10zM13 21h6v1h-6zM7 14h1v3h-1zM24 14h1v3h-1z"/>
+    <path fill="#3a2a22" d="M11 12h3v1h-3zM18 12h3v1h-3z"/>
+    <path fill="#f4a58a" d="M9 18h2v1h-2zM21 18h2v1h-2z"/>
+    <path fill="#c0392b" d="M14 20h1v1h-1zM17 20h1v1h-1z"/>
+    <path fill="#ec7a6c" d="M15 20h2v1h-2z"/>
+    <g class="eo"><path fill="#14141c" d="M11 14h3v4h-3zM18 14h3v4h-3z"/>
+    <path fill="#ffffff" d="M11 14h1v1h-1zM18 14h1v1h-1z"/></g>
+    <g class="ec"><path fill="#14141c" d="M11 16h3v1h-3zM18 16h3v1h-3z"/></g>
+  </g>
+    </g>
+  </g>
+  <rect x="6" y="-8" width="20" height="6" rx="1.4" fill="#ffffff" stroke="#1b1b1b" stroke-width=".6"/>
+  <polygon points="14.5,-2 17.5,-2 16,0" fill="#ffffff" stroke="#1b1b1b" stroke-width=".5" stroke-linejoin="round"/>
+  <rect x="14.8" y="-2.3" width="2.4" height=".8" fill="#ffffff"/>
+  <text x="16" y="-3.6" text-anchor="middle" font-family="Consolas, 'Courier New', monospace" font-size="4" font-weight="700" fill="#1b1b1b">Hello!</text>
+</svg>
