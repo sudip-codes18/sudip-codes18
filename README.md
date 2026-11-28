@@ -10,10 +10,14 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/sudip-codes18/Research-hub-"><img src="https://img.shields.io/badge/Research%20Hub-1b5e86?style=for-the-badge" alt="Research Hub" /></a>
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge" alt="Instagram" /></a>
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" alt="Email" /></a>
+  <a href="https://www.linkedin.com/in/sudip-tamang-55581b393/"><img src="https://skillicons.dev/icons?i=linkedin" width="52" alt="LinkedIn" title="LinkedIn" /></a>
+  &nbsp;&nbsp;
+  <a href="https://www.instagram.com/sudip__116"><img src="https://skillicons.dev/icons?i=instagram" width="52" alt="Instagram" title="Instagram" /></a>
+  &nbsp;&nbsp;
+  <a href="https://cdn-icons-png.flaticon.com/512/124/124010.png
+"><img src="https://skillicons.dev/icons?i=facebook" width="52" alt="Facebook" title="Facebook" /></a>
+  &nbsp;&nbsp;
+  <a href="mailto:sudipcreates3@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="52" alt="Gmail" title="Gmail" /></a>
 </p>
 
 <p align="center">
