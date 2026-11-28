@@ -1,65 +1,59 @@
-<!-- HEADER BANNER (Like a Cover Photo) -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,100:22C55E&height=200&section=header&text=Sudip%20Tamang&fontSize=50&fontAlignY=40&animation=twinkling" width="100%" />
-</div>
+<img src="img/pixel-wave.svg" align="left" width="160" alt="Pixel boy waving hello" />
+<img src="img/pixel-namaste.svg" align="right" width="160" alt="Pixel boy doing namaste" />
 
-<!-- PROFILE CARD (Avatar + Bio side by side) -->
-<table border="0" width="100%">
-  <tr>
-    <td width="30%" align="center" valign="top">
-      <!-- Your GitHub Avatar -->
-      <img src="https://github.com/sudip-codes18.png" width="180" style="border-radius: 50%; border: 4px solid #22C55E;" alt="Sudip Tamang" />
-      <br/><br/>
-      <b>Sudip Tamang</b><br/>
-      <i>MERN Stack Developer</i><br/>
-      📍 Nepal 🇳🇵
-    </td>
-    <td width="70%" valign="top">
-      <h3>👋 About Me</h3>
-      <p>
-        <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1000&color=22C55E&vCenter=true&width=450&lines=Full-Stack+Developer;Martial+Artist+%26+Coder;Building+the+future+one+commit+at+a+time" alt="Typing SVG" />
-      </p>
-      <p>
-        I'm an 18-year-old self-taught developer living independently. I build full-stack web apps with the MERN stack. When I'm not coding, I'm training in martial arts—punching metal and wood because discipline in the gym equals discipline in code. <b>No excuses, just execution.</b> 🥊💻
-      </p>
-      <p>
-        <b>Current Status:</b> Building new React projects & mastering backend logic.
-      </p>
-    </td>
-  </tr>
-</table>
+<h1 align="center">Hi, I'm Sudip</h1>
 
----
+<p align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=900&color=1B5E86&center=true&vCenter=true&width=420&lines=Web+developer;Learning+the+MERN+stack;Building+Research+Hub;Always+learning+something+new" alt="Typing animation" />
+  </a>
+</p>
 
-<!-- HIGHLIGHTS (Like FB Highlights) -->
-<h3 align="center">⚡ Tech Stack</h3>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,js,html,css,tailwind,git,github,vscode&perline=6" />
-</div>
+<p align="center">
+  <a href="https://github.com/sudip-codes18/Research-hub-"><img src="https://img.shields.io/badge/Research%20Hub-1b5e86?style=for-the-badge" alt="Research Hub" /></a>
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/YOUR_HANDLE"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge" alt="Instagram" /></a>
+  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge" alt="Email" /></a>
+</p>
 
-<br/>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=sudip-codes18&label=profile%20views&color=1b5e86&style=flat" alt="Profile views" />
+  <img src="https://img.shields.io/github/followers/sudip-codes18?style=flat&color=1b5e86" alt="Followers" />
+</p>
 
-<!-- STATS SECTION (The Timeline) -->
-<h3 align="center">📊 My Coding Journey</h3>
+<br clear="all" />
 
-<div align="center">
-  <!-- GitHub Streak -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sudip-codes18&theme=radical&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakNum=ffffff&sideNums=ffffff" alt="GitHub Streak" width="60%" />
-  <br/><br/>
-  <!-- Top Languages -->
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudip-codes18&layout=compact&theme=radical&hide_border=true&bg_color=0D1117&title_color=22C55E" alt="Top Languages" width="50%" />
-</div>
+<details open>
+<summary><b>About me</b></summary>
+<br />
 
-<br/>
+[YOUR AGE]-year-old web developer from [YOUR CITY, COUNTRY]. I love building clean, working things for the web and I'm working my way toward full-stack.
 
-<!-- ACTIVITY GRAPH (The Wall) -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sudip-codes18&theme=react-dark&bg_color=0D1117&hide_border=true&line=22C55E&point=ffffff&area=true&area_color=22C55E" alt="Activity Graph" width="100%" />
-</div>
+</details>
 
-<br/>
+<details open>
+<summary><b>What I'm up to now</b></summary>
+<br />
 
-<!-- FOOTER -->
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22C55E,100:0D1117&height=100&section=footer" width="100%" />
-</div>
+- Building [Research Hub](https://github.com/sudip-codes18/Research-hub-): a MERN app to search and share research papers
+- Learning React, Node.js, Express and MongoDB
+- Learning something new every day
+
+</details>
+
+<details>
+<summary><b>Tech I use</b></summary>
+<br />
+
+<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,vite,git,github,vscode&theme=light" alt="Tech stack" />
+
+</details>
+
+<details>
+<summary><b>My GitHub stats</b></summary>
+<br />
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=sudip-codes18&show_icons=true&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudip-codes18&layout=compact&hide_border=true" alt="Top languages" />
+
+</details>
