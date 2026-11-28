@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-label="Facebook">
+  <defs><clipPath id="c"><rect width="48" height="48" rx="10"/></clipPath></defs>
+  <rect width="48" height="48" rx="10" fill="#1877F2"/>
+  <g clip-path="url(#c)" fill="none" stroke="#ffffff" stroke-width="6">
+    <path d="M33 9h-3.5A5.5 5.5 0 0 0 24 14.5V50"/>
+    <path d="M16 26h17"/>
+  </g>
+</svg>
