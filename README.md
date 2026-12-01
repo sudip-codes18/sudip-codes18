@@ -12,8 +12,6 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/sudip-tamang-55581b393/"><img src="https://skillicons.dev/icons?i=linkedin" width="52" alt="LinkedIn" title="LinkedIn" /></a>
   &nbsp;&nbsp;
-  <a href="https://www.instagram.com/sudip__116"><img src="https://skillicons.dev/icons?i=instagram" width="52" alt="Instagram" title="Instagram" /></a>
-  &nbsp;&nbsp;
   <a href="https://www.facebook.com/share/1Cd9BUDrqr/"><img src="img/facebook.svg" width="52" alt="Facebook" title="Facebook" /></a>
   &nbsp;&nbsp;
   <a href="mailto:sudipcreates3@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="52" alt="Gmail" title="Gmail" /></a>
